@@ -49,7 +49,7 @@ pub struct Parsed {
 }
 
 pub fn from_text(text: &str) -> Parsed {
-    from_bni(&bni_rs::parse(text))
+    from_bni(&bni_rs::parse_text(text))
 }
 
 /// [`from_text`] of a document already parsed. Its BNI errors come first.
